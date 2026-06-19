@@ -1,0 +1,5 @@
+# Replace https://example.ru/ with the production domain before publishing.
+User-agent: *
+Disallow:
+
+Sitemap: https://example.ru/sitemap.xml

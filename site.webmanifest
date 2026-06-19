@@ -1,0 +1,17 @@
+{
+  "name": "Центр инженерных экспертиз — экспертиза РИИ",
+  "short_name": "Экспертиза РИИ",
+  "description": "Негосударственная экспертиза результатов инженерных изысканий для экспертных и проектных организаций.",
+  "lang": "ru-RU",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#062a66",
+  "icons": [
+    {
+      "src": "assets/logo-icon.png",
+      "sizes": "752x744",
+      "type": "image/png"
+    }
+  ]
+}
